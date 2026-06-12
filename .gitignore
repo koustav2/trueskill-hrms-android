@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+
+# NOTE: keystore.properties and app/keystore/*.jks are intentionally committed
+# for this shared TEST release version. For a real production release, remove
+# them from version control and use your own signing key.
